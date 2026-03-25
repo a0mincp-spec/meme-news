@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1774103010704,
+    "username": "dev",
+    "password": "8487965b383dfa60313c4c91ce3d972b:aedbfa31038f27de92740727f79ad9988543f09101d7eb02132fd2ff9f365e3f463ae46f2b46450a2214da16bfff67d06b53b16b18ef06ee767ee1da0380bf72"
+  },
+  {
+    "id": 1774457524963,
+    "username": "testuser",
+    "password": "7124539e32327792be47cc41c8f0621e:a450a24c39e27eb7821e1aa556eb8725873d71373b8da020660aa68a19efdd2da353e8f6cb5668e66b32037104e40ef79f8cd5e17ce375aae6c40a78f9fff8b1",
+    "friends": [],
+    "friendRequests": [
+      "dev"
+    ]
+  },
+  {
+    "id": 1774459707350,
+    "username": "testuser_unique_123",
+    "password": "41ed1d4d56666191f72566b3e0424ee7:bad752304ef9184cf536e15e449a94fae67a28287298fcec02772a73eed683fe65a1cae72c62085b00eb5ccb9d39e184b734bdb672ea00e0237e0880d3f99229",
+    "friends": [],
+    "friendRequests": []
+  }
+]

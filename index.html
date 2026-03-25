@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ka" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme News | The Global Standard</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="topbar">
+        <div class="container flex-between">
+            <div class="topbar-info">
+                <span><i class="ph ph-calendar-blank"></i> <span id="current-date">ოთხშაბათი, 21 მარტი, 2026</span></span>
+                <span><i class="ph ph-trend-up"></i> სტოკები: +1.2%</span>
+            </div>
+            <div class="topbar-info" id="topbar-auth">
+                <span><a href="login.html">შესვლა</a></span>
+                <span><a href="register.html">რეგისტრაცია</a></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header id="main-header">
+        <div class="container flex-between nav-main">
+            <a href="#" class="brand">
+                MEME NEWS <span class="brand-dot"></span>
+            </a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">მთავარი</a></li>
+                    <li id="nav-upload-item" style="display: none;"><a href="#" id="nav-btn-upload" style="color: var(--brand-primary); font-weight: 700;"><i class="ph ph-plus-circle"></i> ატვირთვა</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions" style="display: flex; align-items: center; gap: 1rem;">
+                <div style="position: relative;">
+                    <i class="ph ph-magnifying-glass" style="position: absolute; left: 0.5rem; top: 50%; transform: translateY(-50%); color: var(--text-secondary);"></i>
+                    <input type="text" id="search-input" placeholder="ძიება..." style="padding: 0.5rem 0.5rem 0.5rem 2rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); background: var(--bg-surface-elevated); color: white; width: 150px; transition: 0.3s;" onfocus="this.style.width='250px'" onblur="if(!this.value) this.style.width='150px'">
+                </div>
+                <a href="#" class="btn-subscribe">გამოწერა</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breaking News Ticker -->
+    <div class="ticker-wrapper">
+        <div class="ticker-label">
+            <span class="pulsing-dot"></span> ექსკლუზივი
+        </div>
+        <div class="ticker-content">
+            <div class="ticker-track">
+                <div class="ticker-item"><span>BREAKING:</span> "ქურქა" კვლავ ყურადღების ცენტრშია, ახალი დეტალები ვლინდება</div>
+                <div class="ticker-item"><span>UPDATE:</span> საღადოა თუ არა ეს ყველაფერი? ექსპერტები მსჯელობენ</div>
+                <div class="ticker-item"><span>ANNOUNCEMENT:</span> სენსაცია: არავითარი კავშირი TBC-სთან - ეს მხოლოდ იუმორია</div>
+                <div class="ticker-item"><span>TRENDING:</span> ახალი დეტალები ქუჩის ავტორიტეტების ცხოვრებიდან</div>
+                <div class="ticker-item"><span>BREAKING:</span> "ქურქა" კვლავ ყურადღების ცენტრშია, ახალი დეტალები ვლინდება</div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- Hero Bento Grid -->
+            <section class="bento-grid">
+                
+                <!-- Main Feature -->
+                <article class="featured-article reveal" id="hero-feature">
+                    <!-- Updated Image specifically for the Qurqa criminal as requested -->
+                    <img src="qurqa.jpg" class="featured-bg" alt="ქურქა - Qurqa Criminal" onerror="this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80'">
+                    <div class="featured-content">
+                        <span class="category-badge">კრიმინალი / ექსკლუზივი</span>
+                        <h1 class="featured-title"><a href="#">ვინ არის "ქურქა"? - კრიმინალური სამყაროს ახალი ლეგენდა</a></h1>
+                        <p class="featured-excerpt">
+                            ახალი სენსაცია ინტერნეტ სივრცეში! უახლესი დეტალები ამ იდუმალი ახალგაზრდის ("ქურქას") შესახებ. რატომ საუბრობს მასზე ყველა და როგორია მისი რეალური კავშირები "ავტორიტეტებთან"?
+                        </p>
+                        <div class="article-meta">
+                            <span><i class="ph ph-user"></i> დავით გიორგაძე</span>
+                            <span><i class="ph ph-clock"></i> 5 წუთის წინ</span>
+                            <span><i class="ph ph-chat-circle"></i> 340 კომენტარი</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Side Articles List -->
+                <aside class="side-articles reveal" style="transition-delay: 0.1s;">
+                    <div class="section-head">
+                        <h3>Trending Now</h3>
+                        <i class="ph ph-trend-up" style="color: var(--brand-primary);"></i>
+                    </div>
+
+                    <article class="side-card">
+                        <img src="news1_webp_1773938433212.png" alt="News 1" class="side-card-img" onerror="this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                        <div class="side-card-content">
+                            <span class="category-badge orange" style="font-size: 0.6rem; padding: 0.2rem 0.5rem; margin-bottom: 0.5rem;">კრიმინალი</span>
+                            <h4 class="side-card-title">როგორ გახდა "ქურქა" ინტერნეტის მთავარი გმირი?</h4>
+                            <div class="article-meta">
+                                <span><i class="ph ph-clock"></i> 2 სთ წინ</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="side-card">
+                        <img src="news2_webp_1773938450519.png" alt="News 2" class="side-card-img" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                        <div class="side-card-content">
+                            <span class="category-badge blue" style="font-size: 0.6rem; padding: 0.2rem 0.5rem; margin-bottom: 0.5rem;">საზოგადოება</span>
+                            <h4 class="side-card-title">რატომ ეძებს ყველა "საღადოას"? საიდუმლო იხსნება</h4>
+                            <div class="article-meta">
+                                <span><i class="ph ph-clock"></i> 4 სთ წინ</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="side-card">
+                        <img src="news3_webp_1773938465566.png" alt="News 3" class="side-card-img" onerror="this.src='https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                        <div class="side-card-content">
+                            <span class="category-badge" style="font-size: 0.6rem; padding: 0.2rem 0.5rem; margin-bottom: 0.5rem; background: var(--text-secondary);">შოუ-ბიზნესი</span>
+                            <h4 class="side-card-title">ინტერვიუ "კანონიერ" ხუმარებთან: რეალობა თუ მითი</h4>
+                            <div class="article-meta">
+                                <span><i class="ph ph-clock"></i> 8 სთ წინ</span>
+                            </div>
+                        </div>
+                    </article>
+                </aside>
+
+            </section>
+
+            <!-- Meme Gallery Section -->
+            <div class="section-head reveal" style="margin-bottom: 2rem; margin-top: 3rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                    <h3>საზოგადოების მიმები</h3>
+                    <div id="upload-action-container" style="display: none;">
+                        <button class="btn-subscribe" id="btn-open-upload" style="border: none; cursor: pointer; padding: 0.5rem 1rem;">+ ფოტოს ატვირთვა</button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="news-grid-3" id="meme-gallery" style="margin-bottom: 3rem;">
+                <!-- Memes injected here via JS -->
+            </section>
+
+            <!-- Upload Modal -->
+            <div id="upload-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 1000; justify-content: center; align-items: center;">
+                <div style="background: var(--bg-surface); padding: 2rem; border-radius: var(--radius-lg); width: 90%; max-width: 500px; position: relative;">
+                    <span id="close-upload-modal" style="position: absolute; top: 1rem; right: 1rem; cursor: pointer; font-size: 1.5rem; color: var(--text-secondary);">&times;</span>
+                    <h3 style="margin-bottom: 1.5rem; color: white;">სურათის ატვირთვა</h3>
+                    <div id="upload-error" style="color: var(--brand-primary); margin-bottom: 1rem; display: none;"></div>
+                    <form id="meme-upload-form">
+                        <div style="margin-bottom: 1rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; color: var(--text-secondary);">სათაური (სურვილისამებრ)</label>
+                            <input type="text" id="meme-title" placeholder="სურათის სათაური..." style="width: 100%; padding: 0.8rem; background: var(--bg-surface-elevated); border: 1px solid var(--border-subtle); color: white; border-radius: var(--radius-sm);">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; color: var(--text-secondary);">აირჩიეთ სურათი</label>
+                            <input type="file" id="meme-file" accept="image/png, image/jpeg, image/jpg" required style="width: 100%; color: var(--text-secondary);">
+                        </div>
+                        <button type="submit" class="btn-subscribe" style="width: 100%; border: none; cursor: pointer; padding: 1rem; font-size: 1rem;">ატვირთვა</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Latest News Grid -->
+            <div class="section-head reveal" style="margin-bottom: 2rem;">
+                <h3>ბოლო სიახლეები</h3>
+                <a href="#" style="font-size: 0.875rem; color: var(--text-secondary); text-transform: uppercase;">ყველას ნახვა <i class="ph ph-arrow-right"></i></a>
+            </div>
+
+            <section class="news-grid-3">
+                
+                <article class="grid-card reveal">
+                    <div class="grid-card-img-wrap">
+                        <img src="news1_webp_1773938433212.png" alt="News" class="grid-card-img" onerror="this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    </div>
+                    <div class="grid-card-body">
+                        <div class="article-meta" style="margin-bottom: 0.5rem;">
+                            <span style="color: var(--brand-primary); font-weight: 600;">მსოფლიო</span>
+                            <span>&bull;</span>
+                            <span>დღეს, 14:30</span>
+                        </div>
+                        <h3 class="grid-card-title"><a href="#">გლობალური ბაზრების რყევა: რას ელიან ანალიტიკოსები წლის ბოლომდე</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">ფინანსური ექსპერტები აფრთხილებენ ინვესტორებს მოსალოდნელი ცვლილებების შესახებ...</p>
+                    </div>
+                </article>
+
+                <article class="grid-card reveal" style="transition-delay: 0.1s;">
+                    <div class="grid-card-img-wrap">
+                        <img src="news2_webp_1773938450519.png" alt="News" class="grid-card-img" onerror="this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    </div>
+                    <div class="grid-card-body">
+                        <div class="article-meta" style="margin-bottom: 0.5rem;">
+                            <span style="color: #2563eb; font-weight: 600;">ტექნოლოგიები</span>
+                            <span>&bull;</span>
+                            <span>გუშინ</span>
+                        </div>
+                        <h3 class="grid-card-title"><a href="#">ახალი AI მოდელი რომელიც ჩაანაცვლებს ტრადიციულ დაპროგრამებას</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">ტექნოლოგიური გიგანტების უახლესი პროდუქტები ცვლის ინდუსტრიის წესებს...</p>
+                    </div>
+                </article>
+
+                <article class="grid-card reveal" style="transition-delay: 0.2s;">
+                    <div class="grid-card-img-wrap">
+                        <img src="news3_webp_1773938465566.png" alt="News" class="grid-card-img" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    </div>
+                    <div class="grid-card-body">
+                        <div class="article-meta" style="margin-bottom: 0.5rem;">
+                            <span style="color: #ea580c; font-weight: 600;">პოლიტიკა</span>
+                            <span>&bull;</span>
+                            <span>2 დღის წინ</span>
+                        </div>
+                        <h3 class="grid-card-title"><a href="#">არჩევნების მოახლოება და ახალი სოციოლოგიური კვლევები</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">ვინ მიიწევს წინ და ვის რეიტინგები ეცემა მოახლოებული არჩევნების წინ...</p>
+                    </div>
+                </article>
+
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="padding-right: 2rem;">
+                    <a href="#" class="brand" style="font-size: 1.5rem; margin-bottom: 1rem;">
+                        MEME NEWS <span class="brand-dot"></span>
+                    </a>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                        ყველაზე სანდო და ობიექტური ინფორმაცია, სატირული ელემენტებით. ახალი ამბები, ანალიტიკა და ექსკლუზივები ყოველდღიურად.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>კატეგორიები</h4>
+                    <div class="footer-links">
+                        <a href="#">კრიმინალი</a>
+                        <a href="#">პოლიტიკა</a>
+                        <a href="#">ეკონომიკა</a>
+                        <a href="#">საზოგადოება</a>
+                        <a href="#">ტექნოლოგიები</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>ჩვენს შესახებ</h4>
+                    <div class="footer-links">
+                        <a href="#">რედაქცია</a>
+                        <a href="#">კონტაქტი</a>
+                        <a href="#">რეკლამა</a>
+                        <a href="#">წესები და პირობები</a>
+                        <a href="#">კონფიდენციალურობა</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MEME NEWS. ყველა უფლება დაცულია.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Friends Modal -->
+    <div id="friends-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 1000; justify-content: center; align-items: center;">
+        <div style="background: var(--bg-surface); padding: 2rem; border-radius: var(--radius-lg); width: 90%; max-width: 500px; position: relative;">
+            <span id="close-friends-modal" style="position: absolute; top: 1rem; right: 1rem; cursor: pointer; font-size: 1.5rem; color: var(--text-secondary);">&times;</span>
+            <h3 style="margin-bottom: 1.5rem; color: white;">მეგობრები</h3>
+            
+            <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+                <button id="tab-my-friends" class="btn-subscribe" style="flex: 1; border: none; cursor: pointer;">მეგობრები</button>
+                <button id="tab-add-friends" class="btn-subscribe" style="flex: 1; background: var(--bg-surface-elevated); border: 1px solid var(--border-subtle); color: var(--text-primary); cursor: pointer;">დამატება</button>
+            </div>
+
+            <div id="friends-list-container" style="max-height: 300px; overflow-y: auto;">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

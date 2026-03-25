@@ -1,0 +1,8 @@
+node_modules/
+users.json
+memes.json
+sessions.json
+uploads/
+server.log
+.DS_Store
+.env
